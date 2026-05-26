@@ -1,0 +1,7 @@
+repair_orders.db
+result.xlsx
+results.xlsx
+*.pdf
+__pycache__/
+*.pyc
+.DS_Store
